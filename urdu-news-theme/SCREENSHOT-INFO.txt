@@ -1,0 +1,51 @@
+SCREENSHOT INFORMATION
+======================
+
+To complete the theme setup, you need to add a screenshot.png file.
+
+REQUIREMENTS:
+- File name: screenshot.png
+- Dimensions: 1200 x 900 pixels (4:3 ratio)
+- Format: PNG
+- Location: Root of theme directory
+
+The screenshot should show:
+1. The header with logo and navigation
+2. The hero section with main story
+3. A portion of the news grid/cards
+4. Urdu text clearly visible
+
+CREATING THE SCREENSHOT:
+
+Method 1: Take a Browser Screenshot
+1. Set up your WordPress site with the theme
+2. Create some sample posts with Urdu content
+3. Add featured images to posts
+4. Navigate to the homepage
+5. Set browser window to 1200px wide
+6. Take a screenshot
+7. Crop to 1200 x 900 pixels
+8. Save as screenshot.png in theme root
+
+Method 2: Use Design Software
+1. Open Photoshop/Figma/Sketch
+2. Create 1200 x 900 canvas
+3. Design a mockup showing:
+   - Header with logo "خبریں نامہ" or your logo
+   - Navigation menu in Urdu
+   - Hero section with sample news image
+   - News cards grid below
+4. Export as PNG
+5. Save as screenshot.png in theme root
+
+TIPS:
+- Use high-quality images
+- Ensure Urdu text is legible
+- Show the theme's best features
+- Use professional-looking content
+- Avoid lorem ipsum, use actual Urdu text
+
+Once you have the screenshot.png file, place it in:
+/wp-content/themes/urdu-news-theme/screenshot.png
+
+This will display in the WordPress theme selector.
